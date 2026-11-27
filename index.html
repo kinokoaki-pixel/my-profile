@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>マクドナルド紹介</title>
+  <style>
+    body {
+      background-color: #fff2cc;
+      text-align: center;
+      font-family: sans-serif;
+    }
+
+    h1 {
+      color: red;
+    }
+
+    h2 {
+      color: #b22222;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    button {
+      background-color: red;
+      color: white;
+      padding: 10px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>マクドナルド紹介ページ</h1>
+
+  <h2>マクドナルドとは？</h2>
+  <p>マクドナルドは有名なハンバーガーのお店です。</p>
+  <p>ハンバーガーやポテトなどを食べることができます。</p>
+
+  <h2>人気のメニュー</h2>
+  <p>・ビッグマック</p>
+  <p>・チーズバーガー</p>
+  <p>・マックフライポテト</p>
+  <p>・マックシェイク</p>
+
+  <h2>私のおすすめ</h2>
+  <p>私のおすすめはマックフライポテトです！</p>
+
+  <button onclick="showMessage()">押してね！</button>
+
+  <p id="message"></p>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").innerHTML =
+      "マクドナルドに行きたくなった！";
+    }
+  </script>
+
+</body>
+</html>
